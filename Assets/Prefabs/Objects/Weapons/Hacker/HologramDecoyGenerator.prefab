@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 773364937470172814}
   - component: {fileID: 979029126457090813}
-  - component: {fileID: -8183370720668935088}
   m_Layer: 0
   m_Name: HologramDecoyGenerator
   m_TagString: Untagged
@@ -48,18 +47,19 @@ MonoBehaviour:
   decoyPrefab: {fileID: 1617413556085452, guid: a2356814af52a3247b28604c434d124e, type: 3}
   hp: 50
   cooldown: 15
+  decoyLifetime: 6
   prisonDuration: 3
   prisonRange: 3
   baseStartVfxPrefab: {fileID: 1563644685543134246, guid: fa11bcaeee2ba4342b7e759160c3f53b, type: 3}
-  baseEndVfxPrefab: {fileID: 8276975572803580018, guid: 42c509da04cbca3478761731bf199889, type: 3}
+  baseEndVfxPrefab: {fileID: 0}
   fieldStartVfxPrefab: {fileID: 8206687637810407300, guid: 43b91cdc1154f5d4f80bdf3d8788f3cb, type: 3}
   fieldMiddleVfxPrefab: {fileID: 6274441845855695224, guid: be47f65e122b795448c0cc5379dc150e, type: 3}
-  fieldEndVfxPrefab: {fileID: 8206687637810407300, guid: 43b91cdc1154f5d4f80bdf3d8788f3cb, type: 3}
-  bodyVfxPrefab: {fileID: 2571058174677957190, guid: 4d28ec5b329eeba4896807b4c3615609, type: 3}
+  fieldEndVfxPrefab: {fileID: 432855280188705005, guid: d9b62471d2d40bd4fa057b98b836105b, type: 3}
+  bodyVfxPrefab: {fileID: 4078159859015782583, guid: 33394d55a24b78b40b484f239c7d73e8, type: 3}
   baseStartDuration: 0.35
   fieldStartDuration: 0.35
   fieldMiddleDuration: 0.7
-  fieldEndLifetime: 0.4
-  baseEndLifetime: 0.4
-  vfxScale: 2
-  bodyVfxScale: 2
+  fieldEndLifetime: 0.85
+  baseEndLifetime: 0.85
+  vfxScale: 0.8
+  bodyVfxScale: 0.8

@@ -26,6 +26,6 @@ public class LobbyCharacterSelector : MonoBehaviour
         // ?? UI(?? ??/????)?? timeScale? 0?? ?? ??? ??
         Time.timeScale = 1f;
         // Ȥ�� �ƹ��͵� ���� �� ���� ���� �⺻��(Cyborg)�� Load�ǵ��� �Ǿ�����
-        SceneManager.LoadScene(gameSceneName);
+        SceneTransitionPlayer.LoadScene(gameSceneName, SceneTransitionKind.Glitch);
     }
 }

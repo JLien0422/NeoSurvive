@@ -148,7 +148,7 @@ public abstract class Character : MonoBehaviour
     }
 
     // 데미지 텍스트 표시
-    if (UIManager.Instance != null)
+    if (!(this is Player) && UIManager.Instance != null)
     {
       UIManager.Instance.ShowDamageText(transform.position, amount);
     }

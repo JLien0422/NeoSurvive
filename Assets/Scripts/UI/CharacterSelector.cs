@@ -209,7 +209,7 @@ namespace NeoSurvive.UI
       Time.timeScale = 1f; // 게임 시간 재개
 
       Debug.Log($"게임 시작! 선택된 캐릭터: {selectedCharacter}");
-      SceneManager.LoadScene(gameSceneName);
+      SceneTransitionPlayer.LoadScene(gameSceneName, SceneTransitionKind.Glitch);
     }
 
     private void OnDestroy()

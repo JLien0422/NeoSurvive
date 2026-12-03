@@ -1,0 +1,1271 @@
+fileFormatVersion: 2
+guid: b2d98cd529e5ea041a3729e5932bbbfd
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlasmaExplosion_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1400
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c867abe87b09d190800000000000000
+      internalID: -7937300254286190392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_001
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1400
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22348489bf6f9960800000000000000
+      internalID: 7610924737862316586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_002
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1400
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc109ac4d5fb282d0800000000000000
+      internalID: -3277847171333291571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_003
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1400
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ab1840adeb0c390800000000000000
+      internalID: -7800024711017940379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_004
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1400
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfdb6bb36d8cbad0800000000000000
+      internalID: -2685115818333970474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_005
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1400
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed9bbce9b9636df0800000000000000
+      internalID: -188190512157844000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_006
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1400
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5a519531210f6f0800000000000000
+      internalID: -653002071660452388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1200
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ba9385da21bc100800000000000000
+      internalID: 129217550029007703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_008
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1200
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be036a7849f584b90800000000000000
+      internalID: -7257445707971940117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_009
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1200
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4939d45716ba6e60800000000000000
+      internalID: 7956371903027427662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_010
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1200
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f231d3ac89c49fce0800000000000000
+      internalID: -1370980392445865169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_011
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1200
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1b0c43d9b771f10800000000000000
+      internalID: 2240395254765236662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_012
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1200
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6c251cfc5adb6f0800000000000000
+      internalID: -667194858060724526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_013
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1200
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493489defd4e77990800000000000000
+      internalID: -7388185013262990444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1000
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863d9b07b6d686530800000000000000
+      internalID: 3848446189808243560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_015
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1000
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8880df72f4da8b0800000000000000
+      internalID: -5139364566592354073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_016
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1000
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f709d0955a7fb60800000000000000
+      internalID: 7779868683204067184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_017
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1000
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c19454290404d840800000000000000
+      internalID: 5247823903104209352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_018
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1000
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a764c2090be1de50800000000000000
+      internalID: 6832500533631412135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_019
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1000
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c55927347fbc8c0800000000000000
+      internalID: -3977813976794440675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_020
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1000
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ac39f9072df65e0800000000000000
+      internalID: -1914079935453738495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4fc3acd7bb47b6b0800000000000000
+      internalID: -5280668785015795891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_022
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 800
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00293a56c144d7aa0800000000000000
+      internalID: -6161693826417978880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_023
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 800
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5715347add3a1fde0800000000000000
+      internalID: -1301078644944055947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_024
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 800
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ea3d48058c8e2e0800000000000000
+      internalID: -2096205378389561717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_025
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 800
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0336474a1b4a0b150800000000000000
+      internalID: 5886385795848495920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_026
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 800
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a72df5ad2097b210800000000000000
+      internalID: 1348705139153512355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_027
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 800
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec65ef8bd9b6fe460800000000000000
+      internalID: 7273150248384353998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e61b8c6a80cf6c0800000000000000
+      internalID: -4108399247644070348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_029
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 600
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70f813d35917b7b0800000000000000
+      internalID: -5208666596216082307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_030
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 600
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e544c6aba95fdbe0800000000000000
+      internalID: -1450341961217849886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_031
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 600
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3bf5df96dc359ed0800000000000000
+      internalID: -2407951533257393346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_032
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 600
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb229a11d694efd0800000000000000
+      internalID: -2313558483723473922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_033
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 600
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a2d628ea0e7c650800000000000000
+      internalID: 6253213647744346732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_034
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 600
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18aa6b20cf0b6d10800000000000000
+      internalID: 2119805367644497950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917df67f7d3fc5600800000000000000
+      internalID: 458509370979768089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_036
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 400
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0386d2501001ef740800000000000000
+      internalID: 5187601417345263664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_037
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 400
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fd27a368c800740800000000000000
+      internalID: 5116243684826996549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_038
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 400
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ea749f4be0b3fa0800000000000000
+      internalID: -5820041923007107542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_039
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 400
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2fc9cf92533bef0800000000000000
+      internalID: -93672712796572946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_040
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 400
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7cf3fa1655bb53b0800000000000000
+      internalID: -5522621136615768963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_041
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 400
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8475d0dfa71d8b900800000000000000
+      internalID: 700540068217837384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908296f6cd4f6b2b0800000000000000
+      internalID: -5568994661597894647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_043
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 200
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e59c247111eb350800000000000000
+      internalID: 6034279342325456413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_044
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 200
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81737212c32ca170800000000000000
+      internalID: 8190961138720272779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_045
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 200
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878fdd4970e0a27a0800000000000000
+      internalID: -6401288494628603784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_046
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 200
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab3299d3163f90b0800000000000000
+      internalID: -5719793542854722648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_047
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 200
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468da48184e926250800000000000000
+      internalID: 5936481291310127204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_048
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 200
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc1f4add1851e1d0800000000000000
+      internalID: -3323278164782801716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13becb398951a6f40800000000000000
+      internalID: 5722410021585480497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_050
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b399fb093f22c90800000000000000
+      internalID: -7195921451569300585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlasmaExplosion_051
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 224
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef73126caa5912f0800000000000000
+      internalID: -1001669745686904863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      PlasmaExplosion_000: -7937300254286190392
+      PlasmaExplosion_001: 7610924737862316586
+      PlasmaExplosion_002: -3277847171333291571
+      PlasmaExplosion_003: -7800024711017940379
+      PlasmaExplosion_004: -2685115818333970474
+      PlasmaExplosion_005: -188190512157844000
+      PlasmaExplosion_006: -653002071660452388
+      PlasmaExplosion_007: 129217550029007703
+      PlasmaExplosion_008: -7257445707971940117
+      PlasmaExplosion_009: 7956371903027427662
+      PlasmaExplosion_010: -1370980392445865169
+      PlasmaExplosion_011: 2240395254765236662
+      PlasmaExplosion_012: -667194858060724526
+      PlasmaExplosion_013: -7388185013262990444
+      PlasmaExplosion_014: 3848446189808243560
+      PlasmaExplosion_015: -5139364566592354073
+      PlasmaExplosion_016: 7779868683204067184
+      PlasmaExplosion_017: 5247823903104209352
+      PlasmaExplosion_018: 6832500533631412135
+      PlasmaExplosion_019: -3977813976794440675
+      PlasmaExplosion_020: -1914079935453738495
+      PlasmaExplosion_021: -5280668785015795891
+      PlasmaExplosion_022: -6161693826417978880
+      PlasmaExplosion_023: -1301078644944055947
+      PlasmaExplosion_024: -2096205378389561717
+      PlasmaExplosion_025: 5886385795848495920
+      PlasmaExplosion_026: 1348705139153512355
+      PlasmaExplosion_027: 7273150248384353998
+      PlasmaExplosion_028: -4108399247644070348
+      PlasmaExplosion_029: -5208666596216082307
+      PlasmaExplosion_030: -1450341961217849886
+      PlasmaExplosion_031: -2407951533257393346
+      PlasmaExplosion_032: -2313558483723473922
+      PlasmaExplosion_033: 6253213647744346732
+      PlasmaExplosion_034: 2119805367644497950
+      PlasmaExplosion_035: 458509370979768089
+      PlasmaExplosion_036: 5187601417345263664
+      PlasmaExplosion_037: 5116243684826996549
+      PlasmaExplosion_038: -5820041923007107542
+      PlasmaExplosion_039: -93672712796572946
+      PlasmaExplosion_040: -5522621136615768963
+      PlasmaExplosion_041: 700540068217837384
+      PlasmaExplosion_042: -5568994661597894647
+      PlasmaExplosion_043: 6034279342325456413
+      PlasmaExplosion_044: 8190961138720272779
+      PlasmaExplosion_045: -6401288494628603784
+      PlasmaExplosion_046: -5719793542854722648
+      PlasmaExplosion_047: 5936481291310127204
+      PlasmaExplosion_048: -3323278164782801716
+      PlasmaExplosion_049: 5722410021585480497
+      PlasmaExplosion_050: -7195921451569300585
+      PlasmaExplosion_051: -1001669745686904863
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

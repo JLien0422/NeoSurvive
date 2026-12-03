@@ -36,6 +36,13 @@ public class Player : Character
   [SerializeField] private int fallbackRequiredExpForNextLevel = 125;
   [SerializeField] private int fallbackMaxLevel = 30;
 
+  [Header("Level Up VFX")]
+  [SerializeField] private GameObject levelUpVfxPrefab;
+  [SerializeField, Min(0.1f)] private float levelUpVfxLifetime = 1.45f;
+  [SerializeField, Min(0.01f)] private float levelUpVfxScale = 0.8f;
+  [SerializeField] private Vector2 levelUpVfxOffset = Vector2.zero;
+  private GameObject activeLevelUpVfx;
+
   public int RequiredExpForNextLevel
   {
     get
@@ -341,11 +348,6 @@ public class Player : Character
     // HP는 maxHP 기준으로 즉시 동기화 (스폰 직후 currentHP=0 문제 방지)
     EnsureHpInitialized(refillToMax: true);
 
-    // 특성 보너스는 시작 시점에 한 번 전투 스탯에 반영합니다.
-    ApplyTraitCombatBonuses();
-
-    ApplyLobbyTraitPsychoCorruption(type);
-
     Debug.Log($"[Player] {type} 캐릭터 초기화 완료: HP={currentHP.BaseValue}, ATK={attackDamage.BaseValue}");
   }
 
@@ -364,6 +366,9 @@ public class Player : Character
     base.TakeDamage(amount, sourceWeapon);
     float hpLost = Mathf.Max(0f, hpBeforeHit - currentHP.CurrentValue);
 
+    if (hpLost > 0f && UIManager.Instance != null)
+      UIManager.Instance.ShowDamageText(transform.position, hpLost);
+
     if (hpLost > 0f && HasTrait("reactive_exoskeleton"))
     {
       TriggerReactiveExoskeleton(hpLost);
@@ -372,7 +377,8 @@ public class Player : Character
 
   public int GetTraitLevel(string traitId)
   {
-    return TraitManager.Instance != null ? TraitManager.Instance.GetTraitLevel(traitId) : 0;
+    // 로비 특성 데이터와 UI는 유지하되 인게임 플레이어에게는 적용하지 않습니다.
+    return 0;
   }
 
   public bool HasTrait(string traitId)
@@ -635,6 +641,39 @@ public class Player : Character
     Debug.Log($"🎉 레벨업! 현재 레벨: {level} / 최대 레벨: {MaxLevel} | 다음 필요 경험치: {RequiredExpForNextLevel}");
 
     OnLevelUp?.Invoke(level);
+  }
+
+  public void PlayLevelUpVfx()
+  {
+    if (levelUpVfxPrefab == null) return;
+
+    if (activeLevelUpVfx != null)
+      Destroy(activeLevelUpVfx);
+
+    SpriteRenderer playerRenderer = GetComponentInChildren<SpriteRenderer>();
+    Vector3 footPosition = playerRenderer != null
+      ? new Vector3(playerRenderer.bounds.center.x, playerRenderer.bounds.min.y, transform.position.z)
+      : transform.position;
+
+    activeLevelUpVfx = Instantiate(levelUpVfxPrefab, transform);
+    activeLevelUpVfx.transform.position = footPosition + (Vector3)levelUpVfxOffset;
+    activeLevelUpVfx.transform.localRotation = Quaternion.identity;
+    activeLevelUpVfx.transform.localScale = Vector3.one * levelUpVfxScale;
+
+    Animator animator = activeLevelUpVfx.GetComponentInChildren<Animator>();
+    if (animator != null)
+      animator.updateMode = AnimatorUpdateMode.UnscaledTime;
+
+    StartCoroutine(DestroyLevelUpVfxAfterDelay(activeLevelUpVfx));
+  }
+
+  private IEnumerator DestroyLevelUpVfxAfterDelay(GameObject instance)
+  {
+    yield return new WaitForSecondsRealtime(levelUpVfxLifetime);
+    if (instance != null)
+      Destroy(instance);
+    if (activeLevelUpVfx == instance)
+      activeLevelUpVfx = null;
   }
 
   #region Cyber Psycho

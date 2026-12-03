@@ -1,0 +1,1997 @@
+fileFormatVersion: 2
+guid: 013c00df1d5fc484fb3689a7d1101dcb
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ShatterWipe_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1868
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500dfcf46eb3a8940800000000000000
+      internalID: 5299113771922345989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_001
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1868
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308d3e99ce83a51a0800000000000000
+      internalID: -6820076096853911549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_002
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1868
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed806f0776385d0d0800000000000000
+      internalID: -3398665863481128738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_003
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1868
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f50c77df48c9e60800000000000000
+      internalID: 7970391664709623609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_004
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1868
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7faa104ee542ab2b0800000000000000
+      internalID: -5568097999319356681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_005
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1868
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a16f12d501b03550800000000000000
+      internalID: 6138600930664210856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_006
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1868
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97a0b3597ce37a70800000000000000
+      internalID: 8823656100788217755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1688
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb949a11f203000b0800000000000000
+      internalID: -5764554544316331588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_008
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1688
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c340a950387e9bb0800000000000000
+      internalID: -4927368793239305275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_009
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1688
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384459d4fb16ea840800000000000000
+      internalID: 5237230890946741379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_010
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1688
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfa588306d68d5a0800000000000000
+      internalID: -6496322202449367096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_011
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1688
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44d6f9871e7f8700800000000000000
+      internalID: 544792719499121740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_012
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1688
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d54ea08f609f04b0800000000000000
+      internalID: -5471996213657188909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_013
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1688
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8ae4f7434b0d790800000000000000
+      internalID: -7507302441259456319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1508
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c5e3ce98f6853c0800000000000000
+      internalID: -4370620800198353851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_015
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1508
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37c3ebafa3fd6960800000000000000
+      internalID: 7596996082272552763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_016
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1508
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4e4625f4210ab10800000000000000
+      internalID: 1990611167191819425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_017
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1508
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde608ed4c67fe290800000000000000
+      internalID: -7858932236819599651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_018
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1508
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b37eb2ee1586b4f0800000000000000
+      internalID: -813316314994150479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_019
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1508
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcbcb20bbef3510a0800000000000000
+      internalID: -6911547771624633397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_020
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1508
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b249ec9c4ea6dae80800000000000000
+      internalID: -8165753018481994709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1328
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a58bbf2f7b86390800000000000000
+      internalID: -7824802098323105146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_022
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1328
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed65ffbbe17fe330800000000000000
+      internalID: 3742335072719957475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_023
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1328
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a7e3c96b21d5ad0800000000000000
+      internalID: -2711990825092482462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_024
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1328
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8ae3e5a10748190800000000000000
+      internalID: -7961114982731568957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_025
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1328
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66404a66d94c71390800000000000000
+      internalID: -7847587645358865306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_026
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1328
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70acb7344da791d40800000000000000
+      internalID: 5555606667422059015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_027
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1328
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07ad0bd8569d02b0800000000000000
+      internalID: -5616667851884746996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1148
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca6e14a24f3cb960800000000000000
+      internalID: 7619034225057884877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_029
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1148
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e38e653fe7e0480800000000000000
+      internalID: -8931061427428901332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_030
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1148
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b0d8840ac2d0cf0800000000000000
+      internalID: -284522134530880723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_031
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1148
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46b3604848e3cb70800000000000000
+      internalID: 8918227084139279947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_032
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1148
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a9cc63d8033e4a0800000000000000
+      internalID: -6565350448708150653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_033
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1148
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6697e2b6c16a7f5c0800000000000000
+      internalID: -4181691088002713242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_034
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1148
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dac10f70e7ae52e0800000000000000
+      internalID: -2135084590681699624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 968
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c58da246b49454f0800000000000000
+      internalID: -840883719887813175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_036
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 968
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1243ce5938c66a0e0800000000000000
+      internalID: -2258998850667924447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_037
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 968
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d69f6419a55b7a40800000000000000
+      internalID: 5366977565622769362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_038
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 968
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c7feff116ff58a0800000000000000
+      internalID: -6314057595381384058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_039
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 968
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96767d8651f421e0800000000000000
+      internalID: -2223386961971349859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_040
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 968
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532c908585c9918a0800000000000000
+      internalID: -6333859497671802315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_041
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 968
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84045efa513191990800000000000000
+      internalID: -7414874327622533048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 788
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b158a5ae183563f0800000000000000
+      internalID: -908258045565840976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_043
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 788
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1029fab2ea7fffd0800000000000000
+      internalID: -2305989369972318179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_044
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 788
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb885f8505753320800000000000000
+      internalID: 2537062631833373667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_045
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 788
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e365edeae8060a5e0800000000000000
+      internalID: -1900412876814920130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_046
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 788
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661828655c6e09240800000000000000
+      internalID: 4796587338383917414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_047
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 788
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a33897dccafe840800000000000000
+      internalID: 5255609288671574686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_048
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 788
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e879d57ed72346730800000000000000
+      internalID: 3991370686091073422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 608
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3bdfec76b5610e70800000000000000
+      internalID: 9079650158210177854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_050
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 608
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e76bbe98687bb8d0800000000000000
+      internalID: -2829535550137210905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_051
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 608
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dfc6fb6cf130c610800000000000000
+      internalID: 1639365224575717335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_052
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 608
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0451ffa1ff67df90800000000000000
+      internalID: -6928946417856588788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_053
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 608
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd1e22103b6249f0800000000000000
+      internalID: -485707955594977864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_054
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 608
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3437017b0dc1f90800000000000000
+      internalID: -6981475837657529395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_055
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 608
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb40cd7ac941f3c0800000000000000
+      internalID: -4327596632884360218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 428
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b9b282461ab116f0800000000000000
+      internalID: -715586261007287885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_057
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 428
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cafe6a7223c41d00800000000000000
+      internalID: 942592774877674183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_058
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 428
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70487a06ac4e810a0800000000000000
+      internalID: -6910522070343908345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_059
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 428
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62d67fb2f0cbea20800000000000000
+      internalID: 3092777717946831466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_060
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 428
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3719a5169b30d07b0800000000000000
+      internalID: -5256541095334342285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_061
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 428
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20cf5cf3b75fcafe0800000000000000
+      internalID: -1176295492950819838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_062
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 428
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300a16ccba658c510800000000000000
+      internalID: 1569599766006964227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a29c52903b43c8a0800000000000000
+      internalID: -6286097982893026648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_064
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 248
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2400872477899eb60800000000000000
+      internalID: 7775913869615562818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_065
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 248
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943b9bd8920bb1c30800000000000000
+      internalID: 4331249159164769097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_066
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 248
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8bb7cdfcbdde430800000000000000
+      internalID: 3813946145256487128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_067
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 248
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd7bbeb4d5c514b0800000000000000
+      internalID: -5470248654847902287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_068
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 248
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f4b1843dc1b3820800000000000000
+      internalID: 2898942478916472658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_069
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 248
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1343169ec3efa4950800000000000000
+      internalID: 6434234555219129393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 68
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ddc6c1253799b30800000000000000
+      internalID: 4294590516175887706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_071
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 68
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b22fb136c3fca150800000000000000
+      internalID: 5885346845630079673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_072
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 68
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119d1c786eb82aab0800000000000000
+      internalID: -4998278814191462127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_073
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 68
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6068e0bbe069b87d0800000000000000
+      internalID: -2915071343780264442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_074
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 68
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee120a83b2986d70800000000000000
+      internalID: 9036633952131096300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_075
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 68
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb837424e92dcdfd0800000000000000
+      internalID: -2315744531216648001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_076
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 68
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4783edc41196290800000000000000
+      internalID: -7896761449774025530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: -112
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_078
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: -112
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_079
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: -112
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_080
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: -112
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_081
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: -112
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_082
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: -112
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_083
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: -112
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShatterWipe_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: -292
+        width: 320
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 
+      internalID: 0
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      ShatterWipe_000: 5299113771922345989
+      ShatterWipe_001: -6820076096853911549
+      ShatterWipe_002: -3398665863481128738
+      ShatterWipe_003: 7970391664709623609
+      ShatterWipe_004: -5568097999319356681
+      ShatterWipe_005: 6138600930664210856
+      ShatterWipe_006: 8823656100788217755
+      ShatterWipe_007: -5764554544316331588
+      ShatterWipe_008: -4927368793239305275
+      ShatterWipe_009: 5237230890946741379
+      ShatterWipe_010: -6496322202449367096
+      ShatterWipe_011: 544792719499121740
+      ShatterWipe_012: -5471996213657188909
+      ShatterWipe_013: -7507302441259456319
+      ShatterWipe_014: -4370620800198353851
+      ShatterWipe_015: 7596996082272552763
+      ShatterWipe_016: 1990611167191819425
+      ShatterWipe_017: -7858932236819599651
+      ShatterWipe_018: -813316314994150479
+      ShatterWipe_019: -6911547771624633397
+      ShatterWipe_020: -8165753018481994709
+      ShatterWipe_021: -7824802098323105146
+      ShatterWipe_022: 3742335072719957475
+      ShatterWipe_023: -2711990825092482462
+      ShatterWipe_024: -7961114982731568957
+      ShatterWipe_025: -7847587645358865306
+      ShatterWipe_026: 5555606667422059015
+      ShatterWipe_027: -5616667851884746996
+      ShatterWipe_028: 7619034225057884877
+      ShatterWipe_029: -8931061427428901332
+      ShatterWipe_030: -284522134530880723
+      ShatterWipe_031: 8918227084139279947
+      ShatterWipe_032: -6565350448708150653
+      ShatterWipe_033: -4181691088002713242
+      ShatterWipe_034: -2135084590681699624
+      ShatterWipe_035: -840883719887813175
+      ShatterWipe_036: -2258998850667924447
+      ShatterWipe_037: 5366977565622769362
+      ShatterWipe_038: -6314057595381384058
+      ShatterWipe_039: -2223386961971349859
+      ShatterWipe_040: -6333859497671802315
+      ShatterWipe_041: -7414874327622533048
+      ShatterWipe_042: -908258045565840976
+      ShatterWipe_043: -2305989369972318179
+      ShatterWipe_044: 2537062631833373667
+      ShatterWipe_045: -1900412876814920130
+      ShatterWipe_046: 4796587338383917414
+      ShatterWipe_047: 5255609288671574686
+      ShatterWipe_048: 3991370686091073422
+      ShatterWipe_049: 9079650158210177854
+      ShatterWipe_050: -2829535550137210905
+      ShatterWipe_051: 1639365224575717335
+      ShatterWipe_052: -6928946417856588788
+      ShatterWipe_053: -485707955594977864
+      ShatterWipe_054: -6981475837657529395
+      ShatterWipe_055: -4327596632884360218
+      ShatterWipe_056: -715586261007287885
+      ShatterWipe_057: 942592774877674183
+      ShatterWipe_058: -6910522070343908345
+      ShatterWipe_059: 3092777717946831466
+      ShatterWipe_060: -5256541095334342285
+      ShatterWipe_061: -1176295492950819838
+      ShatterWipe_062: 1569599766006964227
+      ShatterWipe_063: -6286097982893026648
+      ShatterWipe_064: 7775913869615562818
+      ShatterWipe_065: 4331249159164769097
+      ShatterWipe_066: 3813946145256487128
+      ShatterWipe_067: -5470248654847902287
+      ShatterWipe_068: 2898942478916472658
+      ShatterWipe_069: 6434234555219129393
+      ShatterWipe_070: 4294590516175887706
+      ShatterWipe_071: 5885346845630079673
+      ShatterWipe_072: -4998278814191462127
+      ShatterWipe_073: -2915071343780264442
+      ShatterWipe_074: 9036633952131096300
+      ShatterWipe_075: -2315744531216648001
+      ShatterWipe_076: -7896761449774025530
+      ShatterWipe_077: 656698779820367674
+      ShatterWipe_078: 2089395005942119146
+      ShatterWipe_079: -5932719375074189264
+      ShatterWipe_080: -4986422916152631250
+      ShatterWipe_081: -2968693580482771537
+      ShatterWipe_082: -2289773465121293464
+      ShatterWipe_083: -8998321212538855704
+      ShatterWipe_084: -4897831349155227236
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

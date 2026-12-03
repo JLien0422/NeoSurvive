@@ -128,6 +128,7 @@ public class WeaponChoiceController : MonoBehaviour
                 }
 
                 weaponManager.AddWeapon(picked);
+                Player.Instance?.PlayLevelUpVfx();
                 ShowNextQueuedWeaponChoiceIfNeeded();
             }
         );

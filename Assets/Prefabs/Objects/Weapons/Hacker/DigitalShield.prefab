@@ -27,7 +27,7 @@ Transform:
   m_GameObject: {fileID: 2627411191882316743}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -77.0234, y: -27.683973, z: -0.05761004}
+  m_LocalPosition: {x: -77.0234, y: -49.62, z: -0.05761004}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -46,12 +46,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   shieldWavePrefab: {fileID: 1515475878241952546, guid: daea01269be94854e92daa9556af9c2a, type: 3}
-  chargeVfxPrefab: {fileID: 5798792806481249808, guid: 01c953971bb66944f95053f9530c04c0, type: 3}
-  chargeVfxLifetime: 0.55
-  chargeVfxScale: 0.75
-  shieldWaveVfxPrefab: {fileID: 2012846353150024727, guid: a2b49a782d376624586f8379cc881a3e, type: 3}
-  vfxLifetime: 0.8
-  vfxScale: 0.85
+  chargeVfxPrefab: {fileID: 8546675970991392442, guid: fd414b657aca02e41a2c2179fe835c2a, type: 3}
+  chargeVfxLifetime: 2.4
+  chargeVfxScale: 0.54
+  chargeVfxOffset: {x: 0, y: 0}
+  vfxAlpha: 0.82
   fireRate: 4
   damage: 12
   hitRadius: 2.5
@@ -76,4 +75,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   applyToSpriteRenderers: 1
   applyToParticleSystems: 1
+  applyToTMPTexts: 1
   isProjectile: 0

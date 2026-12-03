@@ -14,6 +14,7 @@ namespace NeoSurvive.Weapon
 
         public float hp = 50f;
         public float cooldown = 15f;
+        [Min(0.1f)] public float decoyLifetime = 6f;
 
         public float prisonDuration = 3f;
         public float prisonRange = 3f;
@@ -98,6 +99,7 @@ namespace NeoSurvive.Weapon
 
                 decoy.Initialize(
                     hp,
+                    decoyLifetime,
                     spawnPrison,
                     prisonDuration,
                     prisonRange,
@@ -137,6 +139,7 @@ namespace NeoSurvive.Weapon
 
                 decoy.Initialize(
                     hp * cloneMul,
+                    decoyLifetime,
                     spawnPrison,
                     prisonDuration * cloneMul,
                     prisonRange * cloneMul,

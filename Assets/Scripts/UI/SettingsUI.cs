@@ -3,6 +3,7 @@ using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 using TMPro;
 using System.Collections.Generic;
+using DG.Tweening;
 
 /// <summary>
 /// 설정 UI 관리 스크립트
@@ -10,6 +11,11 @@ using System.Collections.Generic;
 /// </summary>
 public class SettingsUI : MonoBehaviour
 {
+    [Header("탭 연출")]
+    [SerializeField] private float tabEnterOffsetX = 32f;
+    [SerializeField, Min(0.1f)] private float tabEnterDuration = 0.28f;
+    private readonly Dictionary<GameObject, Vector2> tabBasePositions = new Dictionary<GameObject, Vector2>();
+
     [Header("탭 버튼")]
     public Button videoTabButton;
     public Button audioTabButton;
@@ -353,21 +359,52 @@ public class SettingsUI : MonoBehaviour
         if (accountTabPanel != null) accountTabPanel.SetActive(false);
 
         // 선택된 탭만 활성화
+        GameObject selectedPanel = null;
         switch (tabIndex)
         {
             case 0: // 비디오
-                if (videoTabPanel != null) videoTabPanel.SetActive(true);
+                selectedPanel = videoTabPanel;
                 break;
             case 1: // 오디오
-                if (audioTabPanel != null) audioTabPanel.SetActive(true);
+                selectedPanel = audioTabPanel;
                 break;
             case 2: // 게임플레이
-                if (gameplayTabPanel != null) gameplayTabPanel.SetActive(true);
+                selectedPanel = gameplayTabPanel;
                 break;
             case 3: // 계정
-                if (accountTabPanel != null) accountTabPanel.SetActive(true);
+                selectedPanel = accountTabPanel;
                 break;
         }
+
+        PlayTabEntrance(selectedPanel);
+    }
+
+    private void PlayTabEntrance(GameObject panel)
+    {
+        if (panel == null) return;
+
+        panel.SetActive(true);
+        RectTransform rect = panel.transform as RectTransform;
+        if (rect == null) return;
+
+        rect.DOKill();
+        if (!tabBasePositions.TryGetValue(panel, out Vector2 target))
+        {
+            target = rect.anchoredPosition;
+            tabBasePositions.Add(panel, target);
+        }
+        rect.anchoredPosition = target + Vector2.right * tabEnterOffsetX;
+
+        CanvasGroup canvasGroup = panel.GetComponent<CanvasGroup>();
+        if (canvasGroup == null) canvasGroup = panel.AddComponent<CanvasGroup>();
+        canvasGroup.DOKill();
+        canvasGroup.alpha = 0f;
+
+        DOTween.Sequence()
+            .Join(rect.DOAnchorPos(target, tabEnterDuration).SetEase(Ease.OutCubic))
+            .Join(canvasGroup.DOFade(1f, tabEnterDuration * 0.8f))
+            .SetUpdate(true)
+            .SetLink(panel, LinkBehaviour.KillOnDestroy);
     }
 
     /// 비디오 설정 초기화

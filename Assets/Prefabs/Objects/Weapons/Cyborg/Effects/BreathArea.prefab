@@ -46,7 +46,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   hitEffectPrefab: {fileID: 4855111246632576351, guid: 32a9a8ce5ad00514e83f7db9aba959d9, type: 3}
   lifetime: 0.3
-  positionOffset: {x: 0, y: 0, z: 0}
+  positionOffset: {x: 0, y: -0.2, z: 0}
   rotationOffset: {x: 0, y: 0, z: 0}
   scale: {x: 0.5, y: 0.5, z: 1}
   tint: {r: 1, g: 1, b: 1, a: 1}
@@ -212,9 +212,10 @@ MonoBehaviour:
   lifetime: 0.8
   positionOffset: {x: 0, y: 0, z: 0}
   rotationOffset: {x: 0, y: 0, z: 0}
-  scale: {x: 0.55, y: 0.55, z: 1}
-  tint: {r: 1, g: 1, b: 1, a: 1}
+  scale: {x: 0.55, y: 0.3, z: 1}
+  tint: {r: 1, g: 1, b: 1, a: 0.8}
   animationSpeed: 1
   maxAnimationSpeed: 1.5
+  fadeOutDuration: 0.25
   alignToAttackDirection: 0
   sustainedHitLifetime: 0.8

@@ -33,9 +33,11 @@ namespace NeoSurvive.Weapon
         private WeaponBase traitSourceWeapon;
         private float baseHealth;
         private float appliedHealthMultiplier = 1f;
+        private float remainingLifetime;
 
         public void Initialize(
             float hp,
+            float lifetime,
             bool spawnPrison,
             float prisonDur,
             float prisonRange,
@@ -53,6 +55,7 @@ namespace NeoSurvive.Weapon
             float effectiveHealth = Mathf.Max(1f, hp * appliedHealthMultiplier);
             maxHP = new Stat(effectiveHealth);
             currentHP = new Stat(effectiveHealth);
+            remainingLifetime = Mathf.Max(0.1f, lifetime);
 
             this.spawnPrisonOnDeath = spawnPrison;
             this.prisonDuration = prisonDur;
@@ -82,6 +85,14 @@ namespace NeoSurvive.Weapon
         {
             transform.position = fixedPosition;
             if (!initialized || IsDead) return;
+
+            remainingLifetime -= Time.deltaTime;
+            if (remainingLifetime <= 0f)
+            {
+                Die();
+                return;
+            }
+
             float multiplier = RunTraitWeaponStats.Scale(traitSourceWeapon, 1f, RunTraitStat.DecoyHealth);
             if (!Mathf.Approximately(multiplier, appliedHealthMultiplier))
             {
@@ -241,6 +252,9 @@ namespace NeoSurvive.Weapon
 
         private void OnDestroy()
         {
+            if (Application.isPlaying)
+                PlayDeathEffects();
+
             if (bodyVfxInstance != null)
             {
                 Destroy(bodyVfxInstance);

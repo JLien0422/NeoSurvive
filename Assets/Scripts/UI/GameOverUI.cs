@@ -14,6 +14,9 @@ public class GameOverUI : MonoBehaviour
     [Tooltip("게임 오버 전체 패널 (루트 오브젝트)")]
     [SerializeField] private GameObject overPanel;
 
+    [Tooltip("CRT 뒤에서 맵을 가리는 전체 화면 검은 배경")]
+    [SerializeField] private GameObject blackBackground;
+
     [Header("DPS 표")]
     [Tooltip("기존 WeaponStatsPanelUI를 그대로 참조 - None이면 씬에서 자동 탐색")]
     [SerializeField] private WeaponStatsPanelUI weaponStatsPanel;
@@ -39,6 +42,8 @@ public class GameOverUI : MonoBehaviour
 
         if (overPanel != null)
             overPanel.SetActive(false);
+        if (blackBackground != null)
+            blackBackground.SetActive(false);
 
         if (lobbyButton != null)
             lobbyButton.onClick.AddListener(OnLobbyButtonClicked);
@@ -61,6 +66,9 @@ public class GameOverUI : MonoBehaviour
 
     private void OnPlayerDied()
     {
+        if (blackBackground != null)
+            blackBackground.SetActive(true);
+        SceneTransitionPlayer.Play(SceneTransitionKind.CrtOff);
         StartCoroutine(ShowOverUIDelayed());
     }
 
@@ -104,6 +112,6 @@ public class GameOverUI : MonoBehaviour
         if (weaponStatsPanel != null)
             weaponStatsPanel.gameObject.SetActive(false);
 
-        SceneManager.LoadScene("LobbyScene");
+        SceneTransitionPlayer.LoadScene("LobbyScene", SceneTransitionKind.Glitch);
     }
 }

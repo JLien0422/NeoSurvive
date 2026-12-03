@@ -6,6 +6,10 @@ using NeoSurvive.Exp;
 // Character 클래스를 상속받아 캐릭터의 기본 기능을 모두 가집니다.
 public class Enemy : Character
 {
+  [Header("사망 연출")]
+  [SerializeField] private GameObject deathVfxPrefab;
+  [SerializeField, Min(0.1f)] private float deathVfxLifetime = 1.5f;
+
   //************************버프/디버프 관련 헬퍼************************//
   private StatusFlags _enemyFlags; // (추가)
 
@@ -86,6 +90,13 @@ public class Enemy : Character
   protected override void Die()
   {
     if (IsDead) return;
+
+    if (deathVfxPrefab != null)
+    {
+      Collider2D hitbox = GetComponent<Collider2D>();
+      Vector3 spawnPosition = hitbox != null ? hitbox.bounds.center : transform.position;
+      Destroy(Instantiate(deathVfxPrefab, spawnPosition, Quaternion.identity), deathVfxLifetime);
+    }
 
     // 메커니즘의 사망 효과 처리 (Bomber 등)
     EnemyController controller = GetComponent<EnemyController>();

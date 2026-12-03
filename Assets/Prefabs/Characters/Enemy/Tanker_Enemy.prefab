@@ -110,6 +110,8 @@ MonoBehaviour:
   maxHP:
     baseValue: 0
     currentValue: 0
+  deathVfxPrefab: {fileID: 7940174515263490800, guid: ca425609e3fbc204bb5db1ba3fb8f0b8, type: 3}
+  deathVfxLifetime: 1.5
   experienceToGive: 10
   expOrbPrefab: {fileID: 7499127168641198578, guid: 5093d2d9ff78b1148a0eda08955a3664, type: 3}
   dropCount: 1
@@ -269,3 +271,5 @@ MonoBehaviour:
   minScale: {x: 0.2, y: 0.08}
   maxScale: {x: 5, y: 2}
   shadowAlpha: 0.45
+  useFixedWorldSize: 0
+  fixedWorldSize: {x: 1.8, y: 0.5}

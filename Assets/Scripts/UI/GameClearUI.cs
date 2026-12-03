@@ -122,6 +122,6 @@ public class GameClearUI : MonoBehaviour
         if (weaponStatsPanel != null)
             weaponStatsPanel.gameObject.SetActive(false);
 
-        SceneManager.LoadScene("LobbyScene");
+        SceneTransitionPlayer.LoadScene("LobbyScene");
     }
 }

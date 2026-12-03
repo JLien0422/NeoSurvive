@@ -17,6 +17,8 @@ using NeoSurvive.Characters;
 
 public class RunTraitManager : MonoBehaviour
 {
+    private const bool ApplyGameplayEffects = false;
+
     public static RunTraitManager Instance { get; private set; }
 
     [SerializeField] private RunTraitCatalog catalog;
@@ -182,7 +184,7 @@ public class RunTraitManager : MonoBehaviour
 
     public bool HasEffect(RunTraitEffect effect)
     {
-        if (!IsInitialized || effect == null) return false;
+        if (!ApplyGameplayEffects || !IsInitialized || effect == null) return false;
         return acquiredTraits.Any(trait => trait != null && GetTraitLevel(trait.traitId) > 0
             && trait.effect != null && Array.IndexOf(trait.effect, effect) >= 0);
     }
@@ -196,7 +198,7 @@ public class RunTraitManager : MonoBehaviour
     public float GetTagDamageMultiplier(SynergyTag tag)
     {
         float bonus = 0f;
-        if (!IsInitialized)
+        if (!ApplyGameplayEffects || !IsInitialized)
             return 1f;
 
         foreach (RunTraitDefinition trait in acquiredTraits)
@@ -218,7 +220,7 @@ public class RunTraitManager : MonoBehaviour
     /// <summary>대상 태그가 일치하는 획득 효과를 각각 한 번 합산합니다.</summary>
     public float GetWeaponDamageMultiplier(WeaponBase weapon)
     {
-        if (!IsInitialized || weapon == null)
+        if (!ApplyGameplayEffects || !IsInitialized || weapon == null)
             return 1f;
 
         float bonus = 0f;
@@ -245,7 +247,7 @@ public class RunTraitManager : MonoBehaviour
 
     public float GetWeaponStatBonus(WeaponBase weapon, RunTraitStat stat)
     {
-        if (!IsInitialized || weapon == null)
+        if (!ApplyGameplayEffects || !IsInitialized || weapon == null)
             return 0f;
         float bonus = 0f;
         foreach (RunTraitDefinition trait in acquiredTraits)
@@ -265,7 +267,7 @@ public class RunTraitManager : MonoBehaviour
     public RunTraitHitSettings GetHitSettings(WeaponBase weapon)
     {
         RunTraitHitSettings settings = default;
-        if (!IsInitialized || weapon == null) return settings;
+        if (!ApplyGameplayEffects || !IsInitialized || weapon == null) return settings;
         foreach (RunTraitDefinition trait in acquiredTraits)
         {
             if (trait == null || trait.effect == null) continue;
@@ -280,7 +282,7 @@ public class RunTraitManager : MonoBehaviour
 
     public SpecialTraitEffect GetSpecialEffect(WeaponBase weapon, RunTraitSpecialKind kind)
     {
-        if (!IsInitialized || weapon == null) return null;
+        if (!ApplyGameplayEffects || !IsInitialized || weapon == null) return null;
         foreach (var trait in acquiredTraits)
         {
             if (trait == null || trait.effect == null || GetTraitLevel(trait.traitId) <= 0) continue;

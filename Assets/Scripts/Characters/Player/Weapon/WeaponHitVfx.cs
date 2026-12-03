@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 namespace NeoSurvive.Weapon
@@ -18,6 +19,7 @@ namespace NeoSurvive.Weapon
     [SerializeField] private Color tint = Color.white;
     [SerializeField, Min(0.1f)] private float animationSpeed = 1f;
     [SerializeField, Min(0.1f)] private float maxAnimationSpeed = 1.5f;
+    [SerializeField, Min(0f)] private float fadeOutDuration;
     [SerializeField] private bool alignToAttackDirection;
 
     [Header("Sustained Damage Readability")]
@@ -42,7 +44,7 @@ namespace NeoSurvive.Weapon
       recentTargets[available] = targetId;
       recentTargetExpiry[available] = Time.time + duration;
       Spawn(hitEffectPrefab, target.position, attackDirection, positionOffset,
-        rotationOffset, scale, tint, animationSpeed, maxAnimationSpeed, duration,
+        rotationOffset, scale, tint, animationSpeed, maxAnimationSpeed, fadeOutDuration, duration,
         alignToAttackDirection);
     }
 
@@ -58,12 +60,13 @@ namespace NeoSurvive.Weapon
         tint,
         animationSpeed,
         maxAnimationSpeed,
+        fadeOutDuration,
         Mathf.Max(0.01f, Mathf.Min(lifetime, maxLifetime)),
         alignToAttackDirection
       );
     }
 
-    private static void Spawn(
+    private void Spawn(
       GameObject effectPrefab,
       Vector3 position,
       Vector3 attackDirection,
@@ -73,6 +76,7 @@ namespace NeoSurvive.Weapon
       Color effectTint,
       float effectAnimationSpeed,
       float effectMaxAnimationSpeed,
+      float effectFadeOutDuration,
       float effectLifetime,
       bool alignToDirection)
     {
@@ -127,6 +131,36 @@ namespace NeoSurvive.Weapon
       }
 
       Destroy(instance, effectLifetime);
+      if (effectFadeOutDuration > 0f)
+        StartCoroutine(FadeOut(renderers, effectLifetime, effectFadeOutDuration));
+    }
+
+    private static IEnumerator FadeOut(
+      SpriteRenderer[] renderers,
+      float lifetime,
+      float fadeDuration)
+    {
+      fadeDuration = Mathf.Min(fadeDuration, lifetime);
+      yield return new WaitForSeconds(Mathf.Max(0f, lifetime - fadeDuration));
+
+      Color[] startColors = new Color[renderers.Length];
+      for (int i = 0; i < renderers.Length; i++)
+        if (renderers[i] != null) startColors[i] = renderers[i].color;
+
+      float elapsed = 0f;
+      while (elapsed < fadeDuration)
+      {
+        elapsed += Time.deltaTime;
+        float alpha = 1f - Mathf.Clamp01(elapsed / fadeDuration);
+        for (int i = 0; i < renderers.Length; i++)
+        {
+          if (renderers[i] == null) continue;
+          Color color = startColors[i];
+          color.a *= alpha;
+          renderers[i].color = color;
+        }
+        yield return null;
+      }
     }
   }
 }

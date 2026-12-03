@@ -59,6 +59,8 @@ MonoBehaviour:
   maxHP:
     baseValue: 0
     currentValue: 0
+  deathVfxPrefab: {fileID: 6862337910535384894, guid: d2184d72fd246684ba51d09ccdd9cd0b, type: 3}
+  deathVfxLifetime: 1.5
   experienceToGive: 10
   expOrbPrefab: {fileID: 7499127168641198578, guid: 5093d2d9ff78b1148a0eda08955a3664, type: 3}
   dropCount: 1
@@ -103,7 +105,6 @@ MonoBehaviour:
   projectilePrefab: {fileID: 5318986550965804440, guid: 61b30c4777e2a23418f58979164826d3, type: 3}
   projectileSpeed: 5
   projectileDamage: 5
-  projectileLifeTime: 3.5
   shootOffset: {x: 1, y: 0}
   projectileForwardAngleOffset: 0
   gunAnimator: {fileID: -3845994067755810484, guid: f6838d87dcf0e4f44abe6516a7919697, type: 3}

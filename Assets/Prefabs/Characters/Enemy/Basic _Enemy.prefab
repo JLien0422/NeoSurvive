@@ -109,6 +109,8 @@ MonoBehaviour:
   maxHP:
     baseValue: 100
     currentValue: 100
+  deathVfxPrefab: {fileID: 6862337910535384894, guid: d2184d72fd246684ba51d09ccdd9cd0b, type: 3}
+  deathVfxLifetime: 1.5
   experienceToGive: 1000
   expOrbPrefab: {fileID: 7499127168641198578, guid: 5093d2d9ff78b1148a0eda08955a3664, type: 3}
   dropCount: 1

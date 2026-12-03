@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 namespace NeoSurvive.Weapon
@@ -5,7 +6,7 @@ namespace NeoSurvive.Weapon
     /// <summary>
     /// 해커 무기: 디지털 실드
     /// - shieldWavePrefab: 판정/데미지/넉백 전용
-    /// - shieldWaveVfxPrefab: 애니메이션 전용
+    /// - chargeVfxPrefab: 유지 시간 동안 표시되는 실드 애니메이션
     /// </summary>
     public class DigitalShield : MonoBehaviour
     {
@@ -20,9 +21,8 @@ namespace NeoSurvive.Weapon
         [SerializeField] private GameObject chargeVfxPrefab;
         [SerializeField] private float chargeVfxLifetime = 0.55f;
         [SerializeField] private float chargeVfxScale = 0.75f;
-        [SerializeField] private GameObject shieldWaveVfxPrefab;
-        [SerializeField] private float vfxLifetime = 0.8f;
-        [SerializeField] private float vfxScale = 1.0f;
+        [SerializeField] private Vector2 chargeVfxOffset = Vector2.zero;
+        [SerializeField, Range(0f, 1f)] private float vfxAlpha = 0.82f;
 
         [Header("Runtime Stats (CSV 적용값)")]
         [SerializeField] private float fireRate = 4.0f;
@@ -45,6 +45,8 @@ namespace NeoSurvive.Weapon
         private Player owner;
         private float timer = 0f;
         private int level = 1;
+        private Coroutine shieldVfxRoutine;
+        private GameObject activeShieldVfx;
 
         private void Awake()
         {
@@ -146,18 +148,32 @@ namespace NeoSurvive.Weapon
         // =========================
         private void SpawnShieldWaveVFX(Vector3 spawnPos, Transform followTarget)
         {
-            SpawnVisualVFX(chargeVfxPrefab, spawnPos, followTarget, chargeVfxScale, chargeVfxLifetime);
-            SpawnVisualVFX(shieldWaveVfxPrefab, spawnPos, followTarget, vfxScale, vfxLifetime);
+            if (shieldVfxRoutine != null)
+                return;
+
+            shieldVfxRoutine = StartCoroutine(PlayShieldVfxSequence(spawnPos, followTarget));
         }
 
-        private void SpawnVisualVFX(
+        private IEnumerator PlayShieldVfxSequence(Vector3 spawnPos, Transform followTarget)
+        {
+            activeShieldVfx = CreateVisualVFX(
+                chargeVfxPrefab, spawnPos, followTarget, chargeVfxScale, chargeVfxOffset);
+            yield return new WaitForSeconds(chargeVfxLifetime);
+
+            if (activeShieldVfx != null)
+                Destroy(activeShieldVfx);
+            activeShieldVfx = null;
+            shieldVfxRoutine = null;
+        }
+
+        private GameObject CreateVisualVFX(
             GameObject prefab,
             Vector3 spawnPos,
             Transform followTarget,
             float scale,
-            float lifetime)
+            Vector2 localOffset)
         {
-            if (prefab == null) return;
+            if (prefab == null) return null;
 
             GameObject vfx = Instantiate(
                 prefab,
@@ -167,14 +183,31 @@ namespace NeoSurvive.Weapon
 
             vfx.transform.localScale = Vector3.one * TraitStat(scale, RunTraitStat.ShieldRadius);
 
+            foreach (SpriteRenderer renderer in vfx.GetComponentsInChildren<SpriteRenderer>())
+            {
+                Color color = renderer.color;
+                color.a *= vfxAlpha;
+                renderer.color = color;
+            }
+
             // ★ 추가: 플레이어를 따라가도록 부모 설정
             if (followTarget != null)
             {
-                vfx.transform.SetParent(followTarget);
-                vfx.transform.localPosition = Vector3.zero;
+                vfx.transform.SetParent(followTarget, false);
+                vfx.transform.localPosition = new Vector3(localOffset.x, localOffset.y, 0f);
             }
 
-            Destroy(vfx, lifetime);
+            return vfx;
+        }
+
+        private void OnDisable()
+        {
+            if (shieldVfxRoutine != null)
+                StopCoroutine(shieldVfxRoutine);
+            if (activeShieldVfx != null)
+                Destroy(activeShieldVfx);
+            shieldVfxRoutine = null;
+            activeShieldVfx = null;
         }
 
         public void OnLevelUp(int newLevel)

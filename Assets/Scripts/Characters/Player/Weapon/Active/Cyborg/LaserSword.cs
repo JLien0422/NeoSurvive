@@ -44,14 +44,11 @@ namespace NeoSurvive.Weapon
 
     private float baseRange;
     private float baseFireRate;
-    private WeaponHitVfx hitVfx;
-
     private const string weaponId = "lasersword";
     private int currentLevel = 1;
 
     private void Start()
     {
-      hitVfx = GetComponent<WeaponHitVfx>();
       baseRange = range;
       baseFireRate = fireRate;
 
@@ -138,7 +135,7 @@ namespace NeoSurvive.Weapon
 
       Debug.DrawRay(transform.position, forward * range, Color.red, 0.2f);
 
-      SpawnSweepEffect(forward);
+      SpawnSweepEffect(forward, target);
       var replay = new RunTraitAttackSnapshot {
         shape = RunTraitAttackSnapshot.Shape.Fan, origin = transform.position, forward = forward,
         range = range, angle = TraitStat(angle, RunTraitStat.AttackAngle), damage = damage,
@@ -199,7 +196,6 @@ namespace NeoSurvive.Weapon
 
             var src = GetComponentInParent<WeaponSource>();
             character.TakeDamage(damage, src != null ? src.weaponData : null);
-            PlayHitEffect(col, forward);
             RunTraitStatus.ApplyKnockback(character.gameObject, src != null ? src.weaponData : null,
                 Player.Instance != null ? (Vector2)Player.Instance.transform.position : (Vector2)transform.position);
 
@@ -231,15 +227,6 @@ namespace NeoSurvive.Weapon
       }
     }
 
-    private void PlayHitEffect(Collider2D target, Vector3 attackDirection)
-    {
-      if (hitVfx == null || target == null)
-        return;
-
-      Vector3 hitPosition = target.ClosestPoint(transform.position);
-      hitVfx.Play(hitPosition, attackDirection);
-    }
-
     private bool IsEnemyCollider(Collider2D col)
     {
       if (col == null) return false;
@@ -250,7 +237,7 @@ namespace NeoSurvive.Weapon
         (col.transform.parent != null && col.transform.parent.CompareTag(enemyTag));
     }
 
-    private void SpawnSweepEffect(Vector3 forward)
+    private void SpawnSweepEffect(Vector3 forward, Transform target)
     {
       GameObject prefab =
         currentLevel >= 5 && sweepPrefabEnhanced != null
@@ -259,7 +246,14 @@ namespace NeoSurvive.Weapon
 
       if (prefab == null) return;
 
-      Vector3 spawnPos = transform.position + forward * sweepSpawnOffset;
+      Vector3 visualOrigin = Player.Instance != null
+        ? Player.Instance.transform.position
+        : transform.parent != null ? transform.parent.position : transform.position;
+      // Damage is aimed at the closest target, so show the impact there instead
+      // of drawing the slash over the player's body.
+      Vector3 spawnPos = target != null
+        ? target.position
+        : visualOrigin + forward * Mathf.Min(range, 1.2f);
       float angleDeg = Mathf.Atan2(forward.y, forward.x) * Mathf.Rad2Deg;
 
       GameObject go = Instantiate(

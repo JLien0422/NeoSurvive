@@ -195,7 +195,7 @@ public class PauseMenuController : MonoBehaviour
         Time.timeScale = 1f;
         if (!string.IsNullOrEmpty(quitSceneName))
         {
-            SceneManager.LoadScene(quitSceneName);
+            SceneTransitionPlayer.LoadScene(quitSceneName);
             return;
         }
 

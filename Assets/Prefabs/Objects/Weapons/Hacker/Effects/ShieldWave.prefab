@@ -58,7 +58,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 39ea05459dca4e02a453be602412f79e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  hitEffectPrefab: {fileID: 1109181838661558234, guid: 26e62bd98a383e64882139a9609859f3, type: 3}
+  hitEffectPrefab: {fileID: 0}
   lifetime: 0.28
   positionOffset: {x: 0, y: 0, z: 0}
   rotationOffset: {x: 0, y: 0, z: 0}

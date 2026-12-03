@@ -1,0 +1,662 @@
+fileFormatVersion: 2
+guid: c907d33ffb67b9247830ae63c0dc3851
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ShieldIdle_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 212
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7858f22bbd6ef20800000000000000
+      internalID: 3451687722774005739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_001
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 212
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ded210a2b7fee840800000000000000
+      internalID: 5255410161749778133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_002
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 212
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a694bc7c22cae8ac0800000000000000
+      internalID: -3850951365974341270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_003
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 212
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c25da2e97ed27d50800000000000000
+      internalID: 6733689007947731655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_004
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 212
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adba7e86d9e3cdd50800000000000000
+      internalID: 6763349586194443226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_005
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 212
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b946ff8366f0045e0800000000000000
+      internalID: -1927523708797229925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_006
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 212
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b224bbb8cd1df1f40800000000000000
+      internalID: 5701506398441652779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_007
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 212
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf08217f6e85ce40800000000000000
+      internalID: 5676099514661343176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 106
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d7de0c65d6a12d0800000000000000
+      internalID: -3307210756978803363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_009
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 106
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15309dd9869022dd0800000000000000
+      internalID: -2512435297189821615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_010
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 106
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffed9ea036c75e80800000000000000
+      internalID: -8189859484959641607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_011
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 106
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7003f5dead7bfb20800000000000000
+      internalID: 3169264952652529790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_012
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 106
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5beb8c472230b0a0800000000000000
+      internalID: -6867934287370654885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_013
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 106
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e1765c84cf78a70800000000000000
+      internalID: 8829302983962861150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_014
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 106
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ca136e1324929c0800000000000000
+      internalID: -3951554415958053825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_015
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 106
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966dd0a17876ea160800000000000000
+      internalID: 7038677097582024297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438f85fd8d9f32c70800000000000000
+      internalID: 8945267994743339060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_017
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 0
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04434348d62fae830800000000000000
+      internalID: 4101356962857628736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_018
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 0
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21853fd5010b68340800000000000000
+      internalID: 4865770031762593810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_019
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 0
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94a0b5640272a8a0800000000000000
+      internalID: -6295343965899021154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_020
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 0
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e333a6c30bd88caf0800000000000000
+      internalID: -375894780818083010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_021
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 0
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13639fd16f699190800000000000000
+      internalID: -7955204800619781347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_022
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 0
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8165707d2b78b10800000000000000
+      internalID: 1983750797490788557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldIdle_023
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 0
+        width: 107
+        height: 106
+      alignment: 9
+      pivot: {x: 0.35514018, y: 0.6320755}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c07c065a7073560800000000000000
+      internalID: 7293306528424463475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      ShieldIdle_000: 3451687722774005739
+      ShieldIdle_001: 5255410161749778133
+      ShieldIdle_002: -3850951365974341270
+      ShieldIdle_003: 6733689007947731655
+      ShieldIdle_004: 6763349586194443226
+      ShieldIdle_005: -1927523708797229925
+      ShieldIdle_006: 5701506398441652779
+      ShieldIdle_007: 5676099514661343176
+      ShieldIdle_008: -3307210756978803363
+      ShieldIdle_009: -2512435297189821615
+      ShieldIdle_010: -8189859484959641607
+      ShieldIdle_011: 3169264952652529790
+      ShieldIdle_012: -6867934287370654885
+      ShieldIdle_013: 8829302983962861150
+      ShieldIdle_014: -3951554415958053825
+      ShieldIdle_015: 7038677097582024297
+      ShieldIdle_016: 8945267994743339060
+      ShieldIdle_017: 4101356962857628736
+      ShieldIdle_018: 4865770031762593810
+      ShieldIdle_019: -6295343965899021154
+      ShieldIdle_020: -375894780818083010
+      ShieldIdle_021: -7955204800619781347
+      ShieldIdle_022: 1983750797490788557
+      ShieldIdle_023: 7293306528424463475
+      ShieldIdle_024: -3347089396053371068
+      ShieldIdle_025: -7664125121003700708
+      ShieldIdle_026: -6398815343872427949
+      ShieldIdle_027: 1331344251203388491
+      ShieldIdle_028: -6688975640231437003
+      ShieldIdle_029: 5242489436984932169
+      ShieldIdle_030: 363467030280840645
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

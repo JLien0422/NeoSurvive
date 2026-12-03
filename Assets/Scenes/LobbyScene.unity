@@ -18249,6 +18249,7 @@ GameObject:
   - component: {fileID: 1546742906}
   - component: {fileID: 1546742905}
   - component: {fileID: 1546742907}
+  - component: {fileID: 8472864910273641001}
   m_Layer: 5
   m_Name: LobbyTab
   m_TagString: Untagged
@@ -30436,6 +30437,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d967eb93424ef10498130fc617849376, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  tabEnterOffsetX: 32
+  tabEnterDuration: 0.28
   videoTabButton: {fileID: 6111138741701898889}
   audioTabButton: {fileID: 2780152954483972416}
   gameplayTabButton: {fileID: 8026783256499421311}
@@ -32289,6 +32292,26 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4517767399804972573}
   m_CullTransparentMesh: 1
+--- !u!114 &8472864910273641001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1546742903}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bc8f47ca5c74d5b9f16d7c7294e835a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  titleGlowColor: {r: 0.35, g: 0.95, b: 1, a: 1}
+  titleEntranceDuration: 0.65
+  titlePulseDuration: 2.8
+  glitchIntervalMin: 5
+  glitchIntervalMax: 9
+  buttonStartOffsetX: -36
+  buttonMoveDuration: 0.38
+  buttonStagger: 0.08
 --- !u!224 &8492846360133211731
 RectTransform:
   m_ObjectHideFlags: 0

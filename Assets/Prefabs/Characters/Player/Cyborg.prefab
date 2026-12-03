@@ -201,6 +201,10 @@ MonoBehaviour:
   experience: 0
   fallbackRequiredExpForNextLevel: 125
   fallbackMaxLevel: 30
+  levelUpVfxPrefab: {fileID: 8595747661278684492, guid: e3d9c1a74cfc81f4bbb64ab55416a83d, type: 3}
+  levelUpVfxLifetime: 1.45
+  levelUpVfxScale: 0.8
+  levelUpVfxOffset: {x: 0, y: 0}
   level: 1
   attackDamage:
     baseValue: 10

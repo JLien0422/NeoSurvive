@@ -98,8 +98,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 293284e0a919c874d89e8870c41cd40c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  explosionEffectPrefab: {fileID: 1306557926885630770, guid: 2e2f0cf952706b94ab98574d41de929a, type: 3}
-  explosionEffectLifetime: 0.7
+  explosionEffectPrefab: {fileID: 2310435197569127262, guid: 7260b6da47e233c428aa03e4e0e0b567, type: 3}
+  explosionEffectLifetime: 1.7659997
   rotateWhileFlying: 1
   rotateSpeed: 720
 --- !u!114 &389519991200156123
